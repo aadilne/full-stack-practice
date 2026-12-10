@@ -21,7 +21,8 @@ import App_UseMemo from "./16_UseMemo/App_UseMemo"
 import App_UseCallback from "./17_UseCallback/App_UseCallback"
 import App_UseLayoutEffect from "./18_UseLayoutEffect/App_UseLayoutEffect"
 import App_CustomHook from "./19_CustomHook/App_CustomHook"
-import AppHigherOredrComponent from "./20_HigherOrderComponent/AppHigherOredrComponent" 
+import AppHigherOrderComponent from "./20_HigherOrderComponent/AppHigherOrderComponent"
+ 
 
 
 
@@ -73,9 +74,7 @@ function    Main_Component(){
 
             <App_CustomHook/>
 
-            <AppHigherOredrComponent />
-
-
+            <AppHigherOrderComponent />
 
         </div>
     )
