@@ -9,7 +9,7 @@ function B_HigherOrderComponent(WrappedComponent) {
         <h1>Higher Order Component</h1>
 
         <WrappedComponent />
-
+ 
       </div>
     )
   }
