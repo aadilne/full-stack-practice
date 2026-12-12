@@ -12,8 +12,9 @@ function AppHigherOrderComponent() {
   return (
     <div>
       <StudentInfoA />
-      
+    
       <StudentInfoB />
+      
     </div>
   )
 }
