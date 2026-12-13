@@ -1,9 +1,15 @@
 
 
 
-function C_HigherOrderComponent(wrappedComponent) {
+function C_HigherOrderComponent(WrappedComponent) {
 
-  return  function NewComponent(){
+  return  function NewComponent(prop){
+
+    return(
+        <div>
+            <WrappedComponent {...prop} />
+        </div>
+    )
 
   }
 
