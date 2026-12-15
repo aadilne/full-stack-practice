@@ -22,6 +22,7 @@ import App_UseCallback from "./17_UseCallback/App_UseCallback"
 import App_UseLayoutEffect from "./18_UseLayoutEffect/App_UseLayoutEffect"
 import App_CustomHook from "./19_CustomHook/App_CustomHook"
 import AppHigherOrderComponent from "./20_HigherOrderComponent/AppHigherOrderComponent"
+import App_LazyLoadingAndSuspense from "./21_LazyLoadingAndSuspense/App_LazyLoadingAndSuspense"
  
 
 
@@ -75,6 +76,8 @@ function    Main_Component(){
             <App_CustomHook/>
 
             <AppHigherOrderComponent />
+
+            <App_LazyLoadingAndSuspense />
 
         </div>
     )
