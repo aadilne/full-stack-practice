@@ -24,6 +24,7 @@ import App_CustomHook from "./19_CustomHook/App_CustomHook"
 import AppHigherOrderComponent from "./20_HigherOrderComponent/AppHigherOrderComponent"
 import App_LazyLoadingAndSuspense from "./21_LazyLoadingAndSuspense/App_LazyLoadingAndSuspense"
 import App_CreatePortal from "./22_CreatePortal/App_CreatePortal" 
+import App_ErrorBoundary from "./23_ErrorBoundary/App_ErrorBoundary"
 
 
 
@@ -80,6 +81,8 @@ function    Main_Component(){
             <App_LazyLoadingAndSuspense />
         
             <App_CreatePortal />
+
+            <App_ErrorBoundary />
             
         </div>
     )
