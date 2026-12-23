@@ -25,6 +25,7 @@ import AppHigherOrderComponent from "./20_HigherOrderComponent/AppHigherOrderCom
 import App_LazyLoadingAndSuspense from "./21_LazyLoadingAndSuspense/App_LazyLoadingAndSuspense"
 import App_CreatePortal from "./22_CreatePortal/App_CreatePortal" 
 import App_ErrorBoundary from "./23_ErrorBoundary/App_ErrorBoundary"
+import App_ReactHookForm from "./24_ReactHookForm/App_ReactHookForm"
 
 
 
@@ -83,6 +84,8 @@ function    Main_Component(){
             <App_CreatePortal />
 
             <App_ErrorBoundary />
+
+            <App_ReactHookForm />
             
         </div>
     )
