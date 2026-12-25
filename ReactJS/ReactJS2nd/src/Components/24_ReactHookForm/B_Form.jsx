@@ -2,10 +2,12 @@
 
 import { useForm } from 'react-hook-form';
 import {DevTool} from '@hookform/devtools';
+import { useEffect } from 'react';
 
 function B_Form() {
 
-    const { register , handleSubmit , control , formState } = useForm({
+    const { register , handleSubmit , control , formState ,
+       watch , getValues , setValue , reset , trigger } = useForm({
       defaultValues : {
         name : "AAdil Nezam",
         email : "",
@@ -15,26 +17,66 @@ function B_Form() {
           facebook : "",
           twitter : ""
         },
-        phonenumber : ["" , ""]
+        phonenumber : ["" , ""],
+        dob : new Date()
       },
-      dob : new Date()
+//      mode :'all'   // 
+      
     }); // input ko form se jodta hai , validation karke submit karwata hai
 
-    const {errors} = formState;
+    const {errors , dirtyFields , touchedFields , isDirty , 
+            isSubmitting , isSubmitted , isSubmitSuccessful , submitCount} = formState;
 
-    console.log(useForm());
+    //console.log(useForm());
+      console.log(isDirty , dirtyFields , touchedFields)
+    console.log(isSubmitting , isSubmitted , isSubmitSuccessful , submitCount )
+ 
 
     const onSubmit = (data) => {
         console.log(data);
     }
+  
+    // watch()
+    // const  watchForm = watch()
+    // useEffect(() => {
+    //   console.log(watchForm);
+    // }, [watchForm])
+
+    // getValues button name is getFormValue down side
+    const getFormValue = () =>{
+      const values = getValues(["name" , "email"]);
+      console.log(values)
+    }
+
+    //setValue button name is setFormValue down side
+    const setFormValue = () => {
+      setValue("name" , "Nezam Adil" , {
+        shouldValidate : true,
+        shouldDirty : true,
+        shouldTouch : true
+      })
+    }
+
+    const onError = (errors) => {
+      console.log("Error" , errors)
+    }
+
+    useEffect(() => {
+      if(isSubmitSuccessful){
+        reset();
+      }
+      
+    },[isSubmitSuccessful])
 
   return (
     <div>
+        {/* <p>{JSON.stringify(watchForm)}</p> */}
 
-        <form  onSubmit={handleSubmit(onSubmit)}>
+        <form  onSubmit={handleSubmit(onSubmit , onError)}>
         <label htmlFor="name">Name:-  </label>
         <input type="text"  id="name" 
         {...register("name" ,  {
+          // disabled : true,
           required: 'Name is required'
         })} 
         />
@@ -44,6 +86,7 @@ function B_Form() {
         <label htmlFor="email">Email:-  </label>
         <input type="email"  id="email" {...register("email" , {
           required : 'Email is required' , 
+          disabled : watch("name") ==="",
           pattern : {
             value : /^[^@ ]+@[^@ ]+\.[^@ .]{2,}$/,
             message : 'Invalid email address'
@@ -170,6 +213,14 @@ function B_Form() {
         <br /><br />
 
         <button type='submit'>Submit:-  </button>
+        <button type='submit' onClick={getFormValue}>--getFormValue-</button>
+        <button type='submit' onClick={setFormValue}>  --SetFormValue</button>
+        <button type='submit'onClick={() => trigger("name")}> --Validate--</button>
+        <button type='submit' onClick={() => reset({
+          name : "aadu",
+          email : "aadilnezam7782@gmail.com"
+        })}>--ResetBtn</button>
+        
         </form>
     <DevTool control={control} placement='top-right' />
     </div>
