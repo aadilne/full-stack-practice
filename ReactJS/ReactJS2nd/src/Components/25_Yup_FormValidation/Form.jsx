@@ -19,7 +19,7 @@ function Form() {
 
   return (
     <div>
-        <p>Yup Form Validation</p>
+        <p className="text-3xl font-bold text-amber-400">Yup Form Validation</p>
         <form onSubmit={handleSubmit(onSubmit)}>
         <input type="text" placeholder="Name" {...register("name")} />
         <p className="text-red-600">{errors.name?.message}</p>

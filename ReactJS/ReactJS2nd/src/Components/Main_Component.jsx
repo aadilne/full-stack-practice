@@ -27,6 +27,7 @@ import App_CreatePortal from "./22_CreatePortal/App_CreatePortal"
 import App_ErrorBoundary from "./23_ErrorBoundary/App_ErrorBoundary"
 import App_ReactHookForm from "./24_ReactHookForm/App_ReactHookForm"
 import App_YupFormValidation from "./25_Yup_FormValidation/App_YupFormValidation"
+import App_ReactSelect from "./26_ReactSelect/App_ReactSelect"
 
 
 
@@ -89,6 +90,8 @@ function    Main_Component(){
             <App_ReactHookForm />
 
             <App_YupFormValidation />
+
+            <App_ReactSelect />
             
         </div>
     )

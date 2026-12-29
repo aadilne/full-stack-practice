@@ -12,7 +12,8 @@ function ReactSelect() {
 
   return (
     <div>
-        <Select options={options} />
+        <Select  options={options} isMulti 
+        placeholder="Select your fruits" />
 
     </div>
   )

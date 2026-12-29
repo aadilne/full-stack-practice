@@ -4,8 +4,12 @@ import ReactSelect from "./ReactSelect"
 function App_ReactSelect() {
 
   return (
-    <div className="h-100">
+    <div >
+      <p>1. install react-secelt on npm website and install in project</p>
+      <p>2. import in project and use</p>
+
         <ReactSelect />
+        
     </div>
   )
 }
