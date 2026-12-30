@@ -7,7 +7,7 @@ function App() {
   
 
   return (
-    <div className='bg-lime-700'>
+    <div className='bg-amber-950'>
       <Main_Component />
     </div>
   )

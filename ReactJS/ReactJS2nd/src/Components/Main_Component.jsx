@@ -28,6 +28,7 @@ import App_ErrorBoundary from "./23_ErrorBoundary/App_ErrorBoundary"
 import App_ReactHookForm from "./24_ReactHookForm/App_ReactHookForm"
 import App_YupFormValidation from "./25_Yup_FormValidation/App_YupFormValidation"
 import App_ReactSelect from "./26_ReactSelect/App_ReactSelect"
+import App_CURD from "./27_Project/App_CURD"
 
 
 
@@ -36,7 +37,7 @@ function    Main_Component(){
 
 
     return(
-        <div className=" mx-15 px-5 bg-gray-800 text-white">
+        <div className=" mx-15 px-5 bg-lime-950 text-white">
             
             <AppProps />
 
@@ -92,6 +93,8 @@ function    Main_Component(){
             <App_YupFormValidation />
 
             <App_ReactSelect />
+
+            <App_CURD />
             
         </div>
     )
