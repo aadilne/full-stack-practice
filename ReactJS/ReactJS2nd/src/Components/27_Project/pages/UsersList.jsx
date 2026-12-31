@@ -2,6 +2,11 @@
 import { useEffect , useState } from "react";
 import api from "../api/axios";
 
+
+import { DataTable } from 'primereact/datatable';
+import { Column } from 'primereact/column';
+        
+
 function UsersList() {
 
   const [users , setUsers] = useState([])
@@ -21,8 +26,20 @@ function UsersList() {
     <div>
       <p>User CURD</p>
 
+        <div className="card">
+            <DataTable value={users} 
+            showGridlines 
+            >
+                <Column field="id" header="id"></Column>
+                <Column field="name" header="Nanameme"></Column>
+                <Column field="username" header="username"></Column>
+                <Column field="email" header="email"></Column>
+            </DataTable>
+        </div>
+        
     </div>
   )
 }
 
 export default UsersList
+
